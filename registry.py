@@ -1,17 +1,14 @@
-from agents.patient_onboarding_agent import PatientOnboardingAgent
-from agents.monitoring_agent import MonitoringAgent
+from agents.bed_agent import BedAllocatorAgent
 from agents.discharge_agent import DischargeAgent
+from agents.icu_supervisor_agent import ICUSupervisorAgent
+from agents.monitoring_agent import MonitoringAgent
+from agents.patient_onboarding_agent import PatientOnboardingAgent
+
+
 registry = {
-    #"scheduler": None,
     "patient_onboarding": PatientOnboardingAgent(),
+    "bed_allocator": BedAllocatorAgent(),
     "monitoring_agent": MonitoringAgent(),
+    "icu_supervisor": ICUSupervisorAgent(),
     "discharge_agent": DischargeAgent(),
-    #"bed_allocator": None,
-    #"equipment_allocator": None,
-    #"compliance": None,
-    #"clinical_educator": None,
-    #"icu_supervisor": None,
-    #"triage_agent": None,
-    #"patient_interaction": None,
-    #"validation_agent": None
 }
